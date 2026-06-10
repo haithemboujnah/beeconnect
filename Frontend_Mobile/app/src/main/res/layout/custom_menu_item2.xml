@@ -1,0 +1,60 @@
+<!-- res/layout/custom_menu_item.xml -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="220dp"
+    android:layout_height="wrap_content"
+    android:padding="8dp"
+    android:layout_marginBottom="50dp"
+    android:gravity="center">
+
+    <LinearLayout
+        android:layout_width="85dp"
+        android:layout_height="32dp"
+        android:background="@drawable/social_btn"
+        android:gravity="center">
+
+        <ImageView
+            android:id="@+id/deleteIcon"
+            android:layout_width="20dp"
+            android:layout_height="20dp"
+            android:src="@android:drawable/ic_delete"
+            android:layout_gravity="center"
+            app:tint="@color/red" />
+
+        <TextView
+            android:id="@+id/deleteTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Delete"
+            android:textColor="@color/red"
+            android:textAppearance="?android:attr/textAppearanceSmall"
+            android:layout_gravity="center"/>
+    </LinearLayout>
+
+
+    <LinearLayout
+        android:layout_width="85dp"
+        android:layout_height="32dp"
+        android:layout_marginStart="10dp"
+        android:background="@drawable/social_btn"
+        android:gravity="center">
+
+        <ImageView
+            android:id="@+id/updateIcon"
+            android:layout_width="20dp"
+            android:layout_height="20dp"
+            android:src="@android:drawable/ic_menu_edit"
+            android:layout_gravity="center"
+            app:tint="@color/blue" />
+
+        <TextView
+            android:id="@+id/updateTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Update"
+            android:textColor="@color/blue"
+            android:textAppearance="?android:attr/textAppearanceSmall"
+            android:layout_gravity="center"/>
+    </LinearLayout>
+
+</LinearLayout>

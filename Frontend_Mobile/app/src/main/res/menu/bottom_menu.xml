@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/weather"
+        android:title="Weather"
+        android:icon="@drawable/met"></item>
+
+    <item
+        android:id="@+id/agenda"
+        android:title="Calendar"
+        android:icon="@drawable/ic_calendar"></item>
+
+    <item
+        android:id="@+id/addIcon"
+        android:title=""
+        android:actionLayout="@layout/custom_add_icon_layout"
+        app:showAsAction="always"></item>
+
+    <item
+        android:id="@+id/langue"
+        android:title="Language"
+        android:icon="@drawable/langue"></item>
+
+    <item
+        android:id="@+id/chat"
+        android:title="ChatGroup"
+        android:icon="@drawable/msgrr"></item>
+</menu>

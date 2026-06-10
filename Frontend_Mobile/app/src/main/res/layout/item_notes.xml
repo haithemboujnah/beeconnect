@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="8dp"
+    android:layout_margin="10dp"
+    android:elevation="10dp"
+    android:radius="60dp"
+    android:background="@drawable/sbackground">
+
+    <TextView
+        android:id="@+id/noteobsTextView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textStyle="italic"
+        android:textSize="17sp"
+        android:typeface="serif"
+        android:textColor="@color/black_shade_1"
+        android:layout_marginLeft="20dp"
+        android:layout_marginBottom="4dp"/>
+
+    <TextView
+        android:id="@+id/notedateTextView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="5dp"
+        android:textStyle="bold|italic"
+        android:textSize="15sp"
+        android:layout_gravity="right"
+        android:layout_marginRight="20dp"
+        android:typeface="serif"
+        android:textColor="@color/black_shade_1"/>
+
+</LinearLayout>

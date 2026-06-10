@@ -1,0 +1,220 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#EEF9EE"
+    >
+
+    <ImageView
+        android:id="@+id/iv1"
+        android:layout_width="wrap_content"
+        android:layout_height="320dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        android:background="@drawable/top_background1"
+        />
+
+
+        <TextView
+            android:id="@+id/tv1"
+            style="@style/loginHeader"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="180dp"
+            android:layout_marginStart="32dp"
+            android:layout_marginEnd="32dp"
+            android:typeface="serif"
+            android:text="@string/Login"
+            android:textSize="35dp"
+            android:textColor="#199B33"
+            android:textStyle="bold|italic"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintBottom_toBottomOf="@id/iv1"></TextView>
+
+    <com.google.android.material.textfield.TextInputLayout
+        android:id="@+id/email"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tv1"
+        android:layout_marginStart="32dp"
+        android:layout_marginTop="16dp"
+        android:layout_marginEnd="32dp">
+
+        <EditText
+            android:id="@+id/editTextEmail"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:hint="@string/login_email_hint"
+            android:inputType="textEmailAddress"
+            android:ems="10"
+            android:maxLines="1"
+            android:textSize="18dp"
+            android:textColor="@color/green2"
+            android:textColorHint="#199B33"
+            android:drawableStart="@drawable/email"
+            android:drawablePadding="16dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/tv1" />
+
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <com.google.android.material.textfield.TextInputLayout
+        android:id="@+id/password"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/email"
+        android:layout_marginStart="32dp"
+        android:layout_marginTop="16dp"
+        android:layout_marginEnd="32dp">
+
+        <EditText
+            android:id="@+id/editTextPassword"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:drawableStart="@drawable/password2"
+            android:drawablePadding="16dp"
+            android:hint="@string/login_password_hint"
+            android:ems="10"
+            android:maxLines="1"
+            android:textSize="18dp"
+            android:textColor="@color/green2"
+            android:textColorHint="#199B33"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/editTextEmail"
+            android:inputType="textPassword" />
+
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <CheckBox
+        android:id="@+id/checkBox"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/keep_sign_in"
+        android:textSize="16sp"
+        android:textColor="@color/green2"
+        android:layout_marginTop="16dp"
+        android:layout_marginStart="32dp"
+        android:layout_marginEnd="32dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/password"
+        app:buttonTint="@color/green2"/>
+
+
+    <TextView
+        android:id="@+id/rem"
+        style="@style/loginHeader"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="32dp"
+        android:typeface="serif"
+        android:layout_marginTop="20dp"
+        android:layout_marginEnd="32dp"
+        android:drawablePadding="16dp"
+        android:layout_gravity="left"
+        android:text="xxx"
+        android:textSize="10dp"
+        android:textColor="@color/red"
+        android:textStyle="bold|italic"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/checkBox"
+        android:visibility="gone"></TextView>
+
+        <ImageView
+            android:layout_width="80dp"
+            android:layout_height="80dp"
+            android:id="@+id/buttonLogin"
+            android:layout_marginTop="22dp"
+            android:layout_marginEnd="32dp"
+            android:drawablePadding="16dp"
+            android:layout_gravity="right"
+            android:src="@drawable/btn_arraw1"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/checkBox"/>
+
+        <TextView
+            android:id="@+id/tv_regiter"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="32dp"
+            android:text="@string/login_signup_hint"
+            android:textAlignment="textEnd"
+            android:textColor="@color/green"
+            android:textStyle="bold|italic"
+            android:layout_gravity="end"
+            android:textSize="15dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/buttonLogin"
+            />
+
+        <TextView
+            android:id="@+id/tv_forget"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="27dp"
+            android:text="@string/login_forgetpassword_hint"
+            android:textAlignment="textEnd"
+            android:textColor="@color/green"
+            android:textStyle="bold|italic"
+            android:layout_gravity="end"
+            android:textSize="15dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/tv_regiter"
+            />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="32dp"
+            android:layout_marginTop="55dp"
+            android:layout_marginEnd="32dp"
+            android:orientation="horizontal"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/tv_forget">
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:layout_width="0dp"
+                android:layout_height="50dp"
+                android:id="@+id/btnn1"
+                style="@android:style/Widget.Button"
+                android:background="@drawable/social_btn"
+                android:drawableEnd="@drawable/facebook"
+                android:textSize="16dp"
+                android:textStyle="bold"
+                android:textColor="#199B33"
+                android:padding="16dp"
+                android:layout_weight="0.5"
+                android:layout_marginEnd="8dp"
+                android:text="Facebook"
+                android:visibility="gone"/>
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:layout_width="0dp"
+                android:layout_height="50dp"
+                android:id="@+id/btnn2"
+                style="@android:style/Widget.Button"
+                android:background="@drawable/social_btn"
+                android:drawableEnd="@drawable/google"
+                android:textSize="16dp"
+                android:textStyle="bold"
+                android:textColor="#199B33"
+                android:padding="16dp"
+                android:layout_weight="0.5"
+                android:layout_marginEnd="8dp"
+                android:layout_marginStart="8dp"
+                android:text="Google"
+                android:visibility="gone"/>
+
+</LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>
+

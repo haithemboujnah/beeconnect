@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:padding="8dp">
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="80dp">
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:id="@+id/left_chat_user"
+            android:text="User Name"
+            android:textColor="@color/black"
+            android:textSize="13sp"
+            android:gravity="right"
+            android:textStyle="bold"
+            android:paddingStart="5dp"
+            />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:id="@+id/left_chat_view"
+        android:background="@drawable/rounded_corner"
+        android:backgroundTint="#974DFF"
+        android:padding="8dp"
+        android:layout_marginEnd="80dp"
+        android:layout_marginTop="20dp"
+        >
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:id="@+id/left_chat_text_view"
+            android:textColor="@color/white"
+            android:textSize="18sp"
+            />
+        <ImageView
+            android:id="@+id/left_chat_image_view"
+            android:layout_width="250dp"
+            android:layout_height="200dp"
+            android:visibility="gone" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:id="@+id/right_chat_view"
+        android:layout_alignParentEnd="true"
+        android:background="@drawable/rounded_corner"
+        android:backgroundTint="#0055FF"
+        android:padding="8dp"
+        android:layout_marginStart="80dp"
+        >
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:id="@+id/right_chat_text_view"
+            android:textColor="@color/white"
+            android:textSize="18sp"
+            />
+        <ImageView
+            android:id="@+id/right_chat_image_view"
+            android:layout_width="250dp"
+            android:layout_height="200dp"
+            android:src="@drawable/img"
+            android:visibility="gone" />
+    </LinearLayout>
+
+</RelativeLayout>

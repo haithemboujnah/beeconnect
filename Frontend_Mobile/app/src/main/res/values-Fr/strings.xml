@@ -1,0 +1,96 @@
+<resources>
+
+    <string name="app_name">BeeConnect</string>
+    <string name="login_email_hint">E-mail</string>
+    <string name="login_password_hint">Mot de passe</string>
+    <string name="signup_login_hint">Vous avez déjà un compte? Se connecter</string>
+    <string name="login_signup_hint">Vous n\'avez pas de compte? S\'inscrire</string>
+    <string name="login_forgetpassword_hint">Mot de passe oublié? Réinitialisez-le ici</string>
+    <string name="login_name_hint">Nom</string>
+    <string name="login_name2_hint">Nom Complet</string>
+    <string name="login_prenom_hint">Prénom</string>
+    <string name="login_confpassword_hint">Confirmer le mot de passe</string>
+    <string name="login_numero_hint">Numéro de téléphone</string>
+    <string name="login_adresse_hint">Adresse</string>
+    <string name="login_type_hint">Type de culture</string>
+    <string name="EditProfile">Modifier le profil</string>
+    <string name="login_contc_hint">Ligne de contact</string>
+
+    <string name="New_Password">Nouveau mot de passe</string>
+    <string name="ConfirmPassword">Confirmer le mot de passe</string>
+    <string name="email">E-mail</string>
+    <string name="SendCode">Envoyer le Code</string>
+
+    <string name="Notes">Notes</string>
+    <string name="Annonce_List">Liste des Annonces</string>
+    <string name="Sign_up_Apiculteur">Inscription pour l\'apiculteur</string>
+    <string name="Sign_up_Agriculteur">Inscription pour l\'agriculteur</string>
+    <string name="Update_Profile">Mettre à jour le profile</string>
+    <string name="Description">Description</string>
+    <string name="Login">Connexion</string>
+    <string name="Check_Your_Internet">Vérifiez votre connexion Internet</string>
+
+    <string name="nammme">n</string>
+    <string name="city">Entrez le nom de la ville</string>
+    <string name="NA">N/A</string>
+    <string name="Condition">Condition</string>
+    <string name="WINDSPEED">VITESSE DU VENT</string>
+    <string name="CLOUD">NUAGES</string>
+    <string name="HUMIDITY">HUMIDITÉ</string>
+    <string name="cwc">Condition météo actuelle</string>
+
+    <string name="VerificationCode">Code de vérification</string>
+    <string name="UpdatePassword">Mettre à jour le mot de passe</string>
+    <string name="ChooseRegistrationType">Choisissez le type d\'inscription</string>
+    <string name="Selectthetypeofregistration">Sélectionnez le type d\'inscription :</string>
+    <string name="HivesList">Liste des Ruches</string>
+    <string name="bot">Bienvenue sur BeeConnect ChatBot 🤖💬\nEssayez-le maintenant !</string>
+    <string name="Calender">Calendrier</string>
+    <string name="SelectedDate">Date sélectionnée : </string>
+    <string name="UpdateNotes">Mettre à jour les notes </string>
+    <string name="AddNotes">Ajouter des notes à </string>
+    <string name="take_your_observation">Entrez vos observations ici</string>
+    <string name="deleteask">Êtes-vous sûr de vouloir supprimer cette ruche avec l\'id</string>
+    <string name="deleteask2">Êtes-vous sûr de vouloir supprimer cette note avec l\'id</string>
+    <string name="deleteask3">Êtes-vous sûr de vouloir supprimer les notes de l\'inspection du Jour</string>
+    <string name="gps">Voici l\'emplacement actuel de votre ruche\n avec ces coordonnées :  </string>
+
+    <string name="login">Connexion</string>
+    <string name="register">Inscription</string>
+    <string name="logo_description">Description du logo de l\'application</string>
+    <string name="sample_bio">Bienvenue sur beeConnect, une plateforme spécialisée dans la gestion à distance des ruches. Notre solution innovante vous offre une surveillance en temps réel de paramètres cruciaux, optimise la production de miel et propose des analyses approfondies. Rejoignez-nous pour une approche intelligente et efficace de l\'apiculture moderne !</string>
+
+    <string name="dashboard_title">Votre titre de tableau de bord</string>
+
+    <string name="drawer_open">Ouvrir</string>
+    <string name="drawer_close">Fermer</string>
+
+    <string name="UpdateRuche">Mettre à jour la ruche</string>
+    <string name="EnterHiveName">Entrer le nom de la ruche</string>
+    <string name="EnterHiveDate">Entrez la date d\'installation de la ruche</string>
+    <string name="HiveDate">Date d\'installation</string>
+    <string name="EnterHiveType">Entrez le type de ruche</string>
+    <string name="EnterHiveEtat">Entrez l\'état de la ruche</string>
+    <string name="Cancel">Annuler</string>
+    <string name="Update">Mettre à jour</string>
+    <string name="AddRuche">Ajouter une ruche</string>
+    <string name="Add">Ajouter</string>
+    <string name="Annonce_List2">Votre liste d\'annonces personnelles</string>
+
+    <string name="newann">Ajouter une nouvelle annonce</string>
+    <string name="Updateann">Mettre à jour l\'annonce</string>
+    <string name="Title">Titre</string>
+    <string name="keep_sign_in">Rester connecté!</string>
+
+    <string name="active">Actif</string>
+    <string name="under_maintenance">En Maintenance</string>
+
+    <string name="Temperature">Température</string>
+    <string name="Humidity">Humidité</string>
+    <string name="Weight">Poids</string>
+    <string name="Position">Position</string>
+    <string name="Mouvement">Mouvement</string>
+    <string name="Flame">Flamme</string>
+
+    <string name="map">Surveiller l\'emplacement de votre ruche en temps réel</string>
+</resources>

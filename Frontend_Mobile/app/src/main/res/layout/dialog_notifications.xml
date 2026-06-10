@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:background="@drawable/diag_background">
+
+    <TextView
+        android:id="@+id/dialog_title"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="16dp"
+        android:text="Notifications"
+        android:textColor="#199B33"
+        android:textSize="18sp"
+        android:textStyle="bold|italic"
+        android:typeface="serif"/>
+    <ImageView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@drawable/mouve"
+        android:id="@+id/move"
+        android:layout_marginTop="-40dp"
+        android:layout_gravity="right"
+        android:layout_marginRight="20dp"/>
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/recyclerViewNotifications"
+        android:layout_marginTop="10dp"
+        android:layout_marginBottom="20dp"/>
+
+    <TextView
+        android:id="@+id/show"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Afficher plus"
+        android:textStyle="bold|italic"
+        android:textSize="14dp"
+        android:textColor="#199B33"
+        android:layout_gravity="center"
+        android:layout_marginBottom="20dp"
+        android:typeface="serif"/>
+
+    <TextView
+        android:id="@+id/mark"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Marquer tout comme lu"
+        android:textStyle="bold|italic"
+        android:textSize="14dp"
+        android:textColor="#199B33"
+        android:layout_gravity="center"
+        android:layout_marginBottom="20dp"
+        android:typeface="serif"/>
+
+
+    <Button
+        android:id="@+id/btn_ok"
+        android:layout_width="180dp"
+        android:layout_height="wrap_content"
+        android:text="OK"
+        android:textStyle="bold"
+        android:textSize="18dp"
+        android:textColor="#199B33"
+        android:layout_gravity="center"
+        style="@android:style/Widget.Button"
+        android:background="@drawable/social_btn"
+        android:layout_marginBottom="8dp"
+        android:typeface="serif"/>
+
+</LinearLayout>

@@ -1,0 +1,78 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="@drawable/backgr"
+    android:layout_margin="10dp"
+    android:elevation="60dp"
+    android:radius="60dp">
+
+    <TextView
+        android:id="@+id/textViewTmp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="18sp"
+        android:textColor="@android:color/black"
+        android:text="TimeStamp: "
+        android:drawableLeft="@drawable/logo_tmp"
+        android:drawablePadding="8dp"
+        android:typeface="serif"/>
+
+    <TextView
+        android:id="@+id/textViewTemperature"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="18sp"
+        android:textColor="@android:color/black"
+        android:text="Temperature: "
+        android:drawableLeft="@drawable/temp"
+        android:drawablePadding="8dp"
+        android:typeface="serif"/>
+
+    <TextView
+        android:id="@+id/textViewHumidity"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="18sp"
+        android:textColor="@android:color/black"
+        android:text="Humidity: "
+        android:drawableLeft="@drawable/hum"
+        android:drawablePadding="8dp"
+        android:typeface="serif"/>
+
+    <TextView
+        android:id="@+id/textViewWeight"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="18sp"
+        android:textColor="@android:color/black"
+        android:text="Weight: "
+        android:drawableLeft="@drawable/weig"
+
+        android:drawablePadding="8dp"
+        android:typeface="serif"/>
+
+    <TextView
+        android:id="@+id/textViewMouvement"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="18sp"
+        android:textColor="@android:color/black"
+        android:text="Mouvement: "
+        android:drawableLeft="@drawable/mouve"
+        android:drawablePadding="8dp"
+        android:typeface="serif"/>
+
+    <TextView
+        android:id="@+id/textViewFlamme"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="18sp"
+        android:textColor="@android:color/black"
+        android:text="Flamme: "
+        android:drawableLeft="@drawable/flamme"
+        android:drawablePadding="8dp"
+        android:typeface="serif"/>
+
+</LinearLayout>

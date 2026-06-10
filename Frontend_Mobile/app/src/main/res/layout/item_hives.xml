@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="10dp"
+    android:elevation="60dp"
+    android:radius="60dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="180dp"
+        android:orientation="vertical"
+        android:background="@color/whiteCardColor">
+
+        <ImageView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:id="@+id/edit"
+            android:src="@drawable/edit"
+            android:layout_gravity="right"
+            android:layout_marginRight="10dp"
+            android:layout_marginTop="10dp"
+            />
+
+        <LinearLayout
+            android:id="@+id/offerDetailsLinearLayout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_horizontal"
+            android:layout_marginLeft="15dp">
+
+            <ImageView
+                android:id="@+id/offerImageView"
+                android:layout_width="72dp"
+                android:layout_height="72dp"
+                android:src="@drawable/hive"
+                android:contentDescription="Logo"
+                android:layout_marginRight="16dp" />
+            <LinearLayout
+                android:id="@+id/offerDetailsLinearLayout2"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:layout_marginLeft="15dp">
+            <TextView
+                android:id="@+id/hivesname"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Hive N"
+                android:typeface="serif"
+                android:textSize="20sp"
+                android:textStyle="bold|italic"
+                android:textColor="@color/black_shade_1"
+                android:layout_marginTop="10dp"/>
+
+            <TextView
+                android:id="@+id/hivesetat"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Normal"
+                android:typeface="serif"
+                android:textSize="15sp"
+                android:layout_marginTop="5dp"
+                android:layout_marginLeft="10dp"
+                android:textColor="#000000"
+                android:textStyle="bold|italic"/>
+        </LinearLayout>
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/offeDetailsLinearLayout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center"
+            android:layout_marginTop="15dp">
+
+            <LinearLayout
+                android:id="@+id/offeDetailsLinearLayout2"
+                android:layout_width="200dp"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:layout_marginRight="20dp">
+
+            <TextView
+                android:id="@+id/hivesdate"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="5dp"
+                android:layout_weight="1"
+                android:text="Installation Date: 2024-02-02"
+                android:textColor="@color/black_shade_1"
+                android:textSize="15sp"
+                android:textStyle="bold|italic"
+                android:typeface="serif" />
+
+
+            </LinearLayout>
+        <ImageView
+            android:id="@+id/eyeIcon"
+            android:layout_width="30dp"
+            android:layout_height="30dp"
+            android:src="@drawable/ic_eye"
+            android:layout_centerVertical="true"
+            android:layout_alignParentStart="true"
+            android:layout_marginRight="20dp"
+            />
+
+        <ImageView
+            android:id="@+id/hiveIcon"
+            android:layout_width="30dp"
+            android:layout_height="30dp"
+            android:src="@drawable/ic_hive"
+            android:layout_centerVertical="true"
+            android:layout_alignParentStart="true"
+            />
+
+     </LinearLayout>
+    </LinearLayout>
+
+</androidx.cardview.widget.CardView>

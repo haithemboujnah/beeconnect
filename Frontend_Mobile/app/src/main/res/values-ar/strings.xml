@@ -1,0 +1,95 @@
+<resources>
+
+    <string name="app_name">BeeConnect</string>
+    <string name="login_email_hint">البريد الإلكتروني</string>
+    <string name="login_password_hint">كلمة المرور</string>
+    <string name="signup_login_hint">هل لديك حساب بالفعل؟ تسجيل الدخول</string>
+    <string name="login_signup_hint">ليس لديك حساب؟ التسجيل</string>
+    <string name="login_forgetpassword_hint">نسيت كلمة المرور؟ إعادة تعيينها هنا</string>
+    <string name="login_name_hint">الاسم</string>
+    <string name="login_name2_hint">الاسم الكامل</string>
+    <string name="login_prenom_hint">اللقب</string>
+    <string name="login_confpassword_hint">تأكيد كلمة المرور</string>
+    <string name="login_numero_hint">رقم الهاتف</string>
+    <string name="login_adresse_hint">العنوان</string>
+    <string name="login_type_hint">نوع الزراعة</string>
+    <string name="EditProfile">تعديل الملف الشخصي</string>
+    <string name="login_contc_hint">خط الاتصال</string>
+    <string name="New_Password">كلمة المرور الجديدة</string>
+    <string name="ConfirmPassword">تأكيد كلمة المرور</string>
+    <string name="email">البريد الإلكتروني</string>
+    <string name="SendCode">إرسال الكود</string>
+
+    <string name="Notes">ملاحظات</string>
+    <string name="Annonce_List"> قائمة الإعلانات </string>
+    <string name="Sign_up_Apiculteur">تسجيل النحال</string>
+    <string name="Sign_up_Agriculteur"> تسجيل المزارع</string>
+    <string name="Update_Profile">تحديث الملف الشخصي</string>
+    <string name="Description">الوصف</string>
+    <string name="Login">تسجيل الدخول</string>
+    <string name="Check_Your_Internet">تحقق من اتصالك بالإنترنت</string>
+
+    <string name="nammme">n</string>
+    <string name="city">أدخل اسم المدينة</string>
+    <string name="NA">غ/م</string>
+    <string name="Condition">الحالة</string>
+    <string name="WINDSPEED">سرعة الرياح</string>
+    <string name="CLOUD">السحب</string>
+    <string name="HUMIDITY">الرطوبة</string>
+    <string name="cwc">حالة الطقس الحالية</string>
+    <string name="UpdateNotes">تحديث الملاحظات</string>
+    <string name="AddNotes">إضافة ملاحظات إلى</string>
+    <string name="take_your_observation">ضع ملاحظاتك هنا</string>
+    <string name="deleteask">هل أنت متأكد أنك تريد حذف هذه الخلية بالمعرف</string>
+    <string name="deleteask2">هل أنت متأكد أنك تريد حذف هذه الملاحظة بالمعرف</string>
+    <string name="deleteask3">هل أنت متأكد أنك تريد حذف الملاحظات الخاصة بفحص اليوم</string>
+    <string name="gps">إليك موقع خلايا النحل الحالي باستخدام هذه الإحداثيات : </string>
+
+    <string name="VerificationCode">كود التحقق</string>
+    <string name="UpdatePassword">تحديث كلمة المرور</string>
+    <string name="ChooseRegistrationType">اختر نوع التسجيل</string>
+    <string name="Selectthetypeofregistration">حدد نوع التسجيل:</string>
+    <string name="HivesList">قائمة الخلايا</string>
+    <string name="bot">مرحبًا بك في BeeConnect ChatBot 🤖💬\nجربه الآن!</string>
+    <string name="Calender">التقويم</string>
+    <string name="SelectedDate">التاريخ المحدد: </string>
+    <string name="Annonce_List2">قائمة إعلاناتك الشخصية</string>
+
+    <string name="login">تسجيل الدخول</string>
+    <string name="register">التسجيل</string>
+    <string name="logo_description">وصف شعار التطبيق</string>
+    <string name="sample_bio">مرحبًا بك في beeConnect، منصة متخصصة في إدارة النحل عن بُعد. تقدم حلاً مبتكرًا يوفر لك مراقبةً في الوقت الفعلي للمعلمات الحيوية الحاسمة، ويحسن إنتاج العسل، ويقدم تحليلات عميقة. انضم إلينا للحصول على نهج ذكي وفعّال لتربية النحل الحديثة!</string>
+
+    <string name="dashboard_title">عنوان لوحة القيادة الخاص بك</string>
+
+    <string name="drawer_open">فتح</string>
+    <string name="drawer_close">إغلاق</string>
+
+    <string name="UpdateRuche">تحديث الخلية</string>
+    <string name="EnterHiveName">أدخل اسم الخلية</string>
+    <string name="EnterHiveDate">أدخل تاريخ تثبيت الخلية</string>
+    <string name="HiveDate">تاريخ تثبيت</string>
+    <string name="EnterHiveType">أدخل نوع الخلية</string>
+    <string name="EnterHiveEtat">أدخل حالة الخلية</string>
+    <string name="Cancel">إلغاء</string>
+    <string name="Update">تحديث</string>
+    <string name="AddRuche">إضافة خلية</string>
+    <string name="Add">إضافة</string>
+
+    <string name="newann">إضافة إعلان جديد</string>
+    <string name="Updateann">تحديث الإعلان</string>
+    <string name="Title">العنوان</string>
+    <string name="keep_sign_in">البقاء متصلًا</string>
+
+    <string name="active">نشط</string>
+    <string name="under_maintenance">تحت الصيانة</string>
+
+    <string name="Temperature">درجة الحرارة</string>
+    <string name="Humidity">الرطوبة</string>
+    <string name="Weight">الوزن</string>
+    <string name="Position">الموقع</string>
+    <string name="Mouvement">الحركة</string>
+    <string name="Flame">اللهب</string>
+
+    <string name="map">مراقبة موقع الخلية الخاصة بك في الوقت الحقيقي</string>
+</resources>

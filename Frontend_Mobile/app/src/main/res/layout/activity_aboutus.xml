@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".AboutusActvity"
+    android:background="@drawable/bg">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:id="@+id/scroll">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <ImageView
+                android:layout_width="match_parent"
+                android:layout_height="400dp"
+                android:src="@drawable/bee1"
+                android:scaleType="fitXY"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:text="À propos de BeeConnect\n\nNotre Mission:\nChez BeeConnect, notre mission est de promouvoir la santé et la durabilité des colonies d'abeilles grâce à la technologie. Nous croyons fermement que les abeilles sont des acteurs vitaux de notre écosystème et qu'il est crucial de les protéger. Notre application mobile vise à fournir aux apiculteurs amateurs et professionnels les outils nécessaires pour surveiller et gérer leurs ruches de manière efficace et respectueuse de l'environnement.\n\nNotre Vision:\nNous aspirons à un monde où les apiculteurs ont accès aux meilleures technologies pour protéger et promouvoir la santé des abeilles. En combinant l'expertise apicole traditionnelle avec l'innovation technologique, nous visons à créer une communauté mondiale engagée dans la préservation des pollinisateurs et de notre environnement.\n\nCe que nous offrons:\nL'application mobile BeeConnect offre une suite complète d'outils de surveillance et de gestion des ruches, conçus pour simplifier le travail des apiculteurs et améliorer le bien-être des abeilles. Grâce à notre interface conviviale et à nos fonctionnalités avancées, les utilisateurs peuvent surveiller en temps réel l'état de leurs ruches, recevoir des alertes en cas de problème, suivre les tendances de production de miel, et bien plus encore.\n\nContactez-nous:\nNous sommes passionnés par les abeilles et engagés à soutenir notre communauté d'apiculteurs. Si vous avez des questions, des commentaires ou des suggestions, n'hésitez pas à nous contacter à l'adresse suivante : contact@beeconnect.com\n\nMerci de soutenir BeeConnect dans notre mission de protection des abeilles et de préservation de notre planète."
+                android:textSize="18dp"
+                android:typeface="serif"
+                android:textColor="@color/black_shade_1"
+                android:textStyle="bold|italic"
+                android:padding="16dp" />
+
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

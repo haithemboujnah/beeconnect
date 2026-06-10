@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:background="@drawable/diag_background">
+
+    <TextView
+        android:id="@+id/dialog_history_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:padding="16dp"
+        android:text="Notifications History"
+        android:textColor="#199B33"
+        android:textSize="18sp"
+        android:textStyle="bold|italic"
+        android:typeface="serif"/>
+
+    <TextView
+        android:id="@+id/count"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:padding="16dp"
+        android:text="14 notifs"
+        android:textColor="#199B33"
+        android:textSize="12sp"
+        android:layout_gravity="right"
+        android:layout_marginTop="-20dp"
+        android:layout_marginRight="20dp"
+        android:textStyle="bold|italic"
+        android:typeface="serif"/>
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recyclerViewHistoryNotifications"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:layout_marginBottom="80dp"/>
+
+    <Button
+        android:id="@+id/btn_ok"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="OK"
+        android:textStyle="bold"
+        android:textSize="18sp"
+        android:layout_marginTop="-60dp"
+        android:textColor="#199B33"
+        android:background="@drawable/social_btn"
+        android:layout_gravity="center"
+        android:typeface="serif"/>
+
+
+</LinearLayout>

@@ -1,0 +1,50 @@
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="@drawable/social_frame">
+    <TextView
+        android:id="@+id/tvtv"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/Notes"
+        android:textStyle="bold|italic"
+        android:textSize="20sp"
+        android:textColor="#199B33"
+        android:layout_gravity="center"
+        android:layout_marginBottom="8dp"/>
+    <EditText
+        android:id="@+id/editTextDescription"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Take notes for your activities\n"
+        android:inputType="textMultiLine"
+        android:layout_gravity="center"
+        android:textSize="18dp"
+        android:textColor="@color/black_shade_1"
+        android:textColorHint="@color/green2"
+        android:drawablePadding="16dp"
+        android:layout_marginTop="10dp"
+        android:textStyle="italic"
+        android:ems="10"
+        android:scrollbars="vertical"/>
+
+    <Button
+        android:id="@+id/buttonSave"
+        android:layout_width="150dp"
+        android:layout_height="wrap_content"
+        android:text="Save"
+        android:textStyle="bold"
+        android:textSize="16dp"
+        android:layout_marginTop="10dp"
+        android:textColor="#199B33"
+        android:layout_gravity="center"
+        style="@android:style/Widget.Button"
+        android:background="@drawable/social_btn"/>
+</LinearLayout>
+</ScrollView>

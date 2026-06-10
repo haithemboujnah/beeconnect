@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="5dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="@drawable/white_background2"
+        android:elevation="3dp">
+
+            <ImageView
+                android:id="@+id/annimage"
+                android:layout_width="match_parent"
+                android:layout_height="100dp"
+                android:text="img"
+                android:textSize="20sp"
+                android:layout_gravity="center"
+                android:src="@drawable/chat"
+                android:textStyle="bold|italic"
+                android:textColor="#000000"
+                android:layout_marginTop="10dp"/>
+            <ImageView
+                android:id="@+id/fav"
+                android:layout_width="25dp"
+                android:layout_height="25dp"
+                android:text="img"
+                android:textSize="20sp"
+                android:layout_marginTop="-100dp"
+                android:layout_marginBottom="75dp"
+                android:layout_gravity="right"
+                android:layout_marginRight="10dp"
+                android:src="@drawable/fav"/>
+            <TextView
+                android:id="@+id/anntitle"
+                android:layout_width="wrap_content"
+                android:layout_weight="1"
+                android:layout_height="wrap_content"
+                android:text="Title"
+                android:typeface="serif"
+                android:textSize="18dp"
+                android:textAlignment="center"
+                android:layout_gravity="center"
+                android:textStyle="bold|italic"
+                android:textColor="#000000"
+                android:layout_marginTop="18dp"/>
+
+            <TextView
+                android:id="@+id/anndt"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="time"
+                android:layout_gravity="right"
+                android:gravity="bottom"
+                android:layout_marginRight="10dp"
+                android:textColor="@color/green2"
+                android:textSize="12sp"
+                android:textStyle="bold|italic"
+                android:typeface="serif"
+                android:layout_marginTop="7dp"
+                android:layout_marginBottom="15dp"/>
+            <TextView
+                android:id="@+id/anndesc"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="@string/Description"
+                android:layout_marginTop="20dp"
+                android:textColor="#000000"
+                android:textSize="14sp"
+                android:textStyle="bold|italic"
+                android:visibility="gone"/>
+
+        </LinearLayout>
+
+
+</LinearLayout>

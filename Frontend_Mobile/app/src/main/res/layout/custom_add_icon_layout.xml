@@ -1,0 +1,20 @@
+<!-- res/layout/custom_add_icon_layout.xml -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:gravity="center">
+
+    <ImageView
+        android:id="@+id/addIcon"
+        android:layout_width="36dp"
+        android:layout_height="36dp"
+        android:src="@drawable/add"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text=""
+        android:visibility="invisible"/>
+
+</LinearLayout>

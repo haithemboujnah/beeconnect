@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="gray">#8F8F8F</color>
+    <color name="blue">#0049FF</color>
+    <color name="colorPrimary">#1F5BF3</color>
+    <color name="colorPrimaryDark">#0947E8</color>
+    <color name="colorAccent">#00A5FF</color>
+    <color name="whiteTextColor">#FFF</color>
+    <color name="primaryTextColor">#2661FA</color>
+    <color name="loginBkColor">#F0F0F0</color>
+    <color name="whiteCardColor">#FFF</color>
+    <color name="orange">#FF5722</color>
+    <color name="cardBackground">#E3F2FD</color>
+    <color name="cardText">#1F5BF3</color>
+    <color name="yell">#E1F3FF4D</color>
+    <color name="green">#29AC05</color>
+    <color name="green2">#549A3F</color>
+    <color name="green3">#C8ECB9</color>
+    <color name="green5">#467439</color>
+    <color name="greeno">#E2FFEB</color>
+    <color name="bgray">#848a84</color>
+    <color name="green4">#9FE696</color>
+    <color name="yellow">#f7c703</color>
+    <color name="red">#FF0000</color>
+    <color name="whito">#d3e4ff</color>
+    <color name="black_shade_1">#292036</color>
+    <color name="transparent">#00000000</color>
+    <color name="transparent_black">#80000000</color>
+    <color name="lavender">#8692f7</color>
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+</resources>

@@ -1,0 +1,95 @@
+<resources>
+
+    <string name="app_name">BeeConnect</string>
+    <string name="login_email_hint">Email</string>
+    <string name="login_password_hint">Password</string>
+    <string name="signup_login_hint">Already have an account? Sign In</string>
+    <string name="login_signup_hint">Don\'t have an account? Sign Up</string>
+    <string name="login_forgetpassword_hint">Forgot your password? Reset it here</string>
+    <string name="login_name_hint">First Name</string>
+    <string name="login_name2_hint">Full Name</string>
+    <string name="login_prenom_hint">Last Name</string>
+    <string name="login_confpassword_hint">Confirm Password</string>
+    <string name="login_numero_hint">Phone Number</string>
+    <string name="login_adresse_hint">Address</string>
+    <string name="login_type_hint">Crop type</string>
+    <string name="EditProfile">Edit Profile</string>
+    <string name="login_contc_hint">Contact line</string>
+
+    <string name="New_Password">New Password</string>
+    <string name="ConfirmPassword">Confirm Password</string>
+    <string name="email">Email</string>
+    <string name="SendCode">Send Code</string>
+
+    <string name="Notes">Notes</string>
+    <string name="Annonce_List">Ads List</string>
+    <string name="Annonce_List2">Your Personal Ads List</string>
+    <string name="Sign_up_Apiculteur">Sign up Apiculteur</string>
+    <string name="Sign_up_Agriculteur">Sign up Agriculteur</string>
+    <string name="Update_Profile">Update Profile</string>
+    <string name="Description">Description</string>
+    <string name="Login">Login</string>
+    <string name="Check_Your_Internet"> Check Your Internet</string>
+
+    <string name="nammme">name</string>
+    <string name="city">Enter City Name</string>
+    <string name="NA">N/A</string>
+    <string name="Condition">Condition</string>
+    <string name="WINDSPEED">WINDSPEED</string>
+    <string name="CLOUD">CLOUD</string>
+    <string name="HUMIDITY">HUMIDITY</string>
+    <string name="cwc">Current Weather condition</string>
+
+    <string name="VerificationCode">Verification Code</string>
+    <string name="UpdatePassword">Update Password</string>
+    <string name="ChooseRegistrationType">Choose Registration Type</string>
+    <string name="Selectthetypeofregistration">Select the type of registration:</string>
+    <string name="HivesList">Hives List</string>
+    <string name="bot">Welcome to BeeConnect
+        ChatBot 🤖💬\nTry it out now!</string>
+    <string name="Calender">Calender</string>
+    <string name="SelectedDate">Selected Date : </string>
+    <string name="UpdateNotes">Update Notes </string>
+    <string name="AddNotes">Add Notes </string>
+    <string name="take_your_observation">Enter your observation here</string>
+
+    <string name="login">Connection</string>
+    <string name="register">Registration</string>
+    <string name="logo_description">App logo</string>
+    <string name="sample_bio">Welcome to beeConnect, a platform specializing in the remote management of bee hives. Our innovative solution gives you real-time monitoring of crucial parameters, optimizes honey production and offers in-depth analytics. Join us for a smart and efficient approach to modern beekeeping!</string>
+    <string name="deleteask">Are you sure you want to delete this hive with id</string>
+    <string name="deleteask2">Are you sure you want to delete this Note with id</string>
+    <string name="deleteask3">Are you sure you want to delete the notes for the inspection of the Day</string>
+    <string name="dashboard_title">Your Dashboard Title</string>
+    <string name="gps">Here is the current location of your hive\n using these coordinates : </string>
+
+    <string name="drawer_open">Open Navigation Drawer</string>
+    <string name="drawer_close">Close Navigation Drawer</string>
+
+    <string name="UpdateRuche">Update Ruche</string>
+    <string name="EnterHiveName">Enter Hive Name</string>
+    <string name="EnterHiveDate">Enter Hive Installation Date</string>
+    <string name="HiveDate">Installation Date</string>
+    <string name="EnterHiveType">Enter Hive Type</string>
+    <string name="EnterHiveEtat">Enter Hive State</string>
+    <string name="Cancel">Cancel</string>
+    <string name="Update">Update</string>
+    <string name="AddRuche">Add Ruche</string>
+    <string name="Add">ADD</string>
+    <string name="newann">Add New Announcement</string>
+    <string name="Updateann"> Update Announcement</string>
+    <string name="Title">Title</string>
+    <string name="keep_sign_in">Keep me Signed in!</string>
+    <string name="active">Active</string>
+    <string name="under_maintenance">Under Maintenance</string>
+
+    <string name="Temperature">Temperature</string>
+    <string name="Humidity">Humidity</string>
+    <string name="Weight">Weight</string>
+    <string name="Position">Position</string>
+    <string name="Mouvement">Movement</string>
+    <string name="Flame">Flame</string>
+
+    <string name="map">Monitor the location of your beehive in real time</string>
+</resources>
+

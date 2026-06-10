@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-feature
+        android:name="android.hardware.telephony"
+        android:required="false" />
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-permission android:name="com.miui.gallery.permission.GALLERY_PROVIDER" />
+    <uses-permission android:name="android.permission.CALL_PHONE" />
+    <uses-permission android:name="android.permission.VIBRATE" />
+    <uses-permission android:name="android.permission.WAKE_LOCK" />
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+
+    <meta-data
+        android:name="com.google.android.geo.API_KEY"
+        android:value="YOUR_API_KEY_HERE" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/icon"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/SmartHive"
+        android:usesCleartextTraffic="true"
+        tools:targetApi="31">
+        <activity
+            android:name=".Graphs.WeightActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Graphs.HumidityActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Graphs.TemperatureActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Notes.NotesActivity"
+            android:exported="false" />
+
+        <receiver
+            android:name=".Calendar.NotificationReceiver"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="com.example.NOTIFICATION_ACTION" />
+            </intent-filter>
+        </receiver>
+
+        <activity
+            android:name=".AboutusActvity"
+            android:exported="false" />
+        <activity
+            android:name=".History.HistoriqueActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Favorite.FavActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ProfilActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Grpmsgs.ChatPageActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Contactmsgs.ContactActivity"
+            android:exported="false" />
+
+        <service
+            android:name=".MyFirebaseMessagingService"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="com.google.firebase.MESSAGING_EVENT" />
+            </intent-filter>
+        </service>
+
+        <activity
+            android:name=".Grpmsgs.GroupChatActivity"
+            android:exported="false" />
+        <activity
+            android:name=".DescActivity2"
+            android:exported="false" />
+        <activity
+            android:name=".GestAnnActivity"
+            android:exported="false" />
+        <activity
+            android:name=".DescActivity"
+            android:exported="false" />
+        <activity
+            android:name=".gps.GpsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".AnnActivity"
+            android:exported="false" />
+        <activity
+            android:name=".MainActivity2"
+            android:exported="false" />
+        <activity
+            android:name=".updateprofilagriActivity"
+            android:exported="false" />
+        <activity
+            android:name=".VerticalScannerActivity"
+            android:screenOrientation="portrait"
+            tools:replace="android:screenOrientation" />
+        <activity
+            android:name=".updateprofilActivity"
+            android:exported="false" />
+        <activity
+            android:name=".SignupAgriActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Weather.WeatherActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Chatbot.ChatbotActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Calendar.AgendaActivity"
+            android:exported="false" />
+        <activity
+            android:name=".DetailsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".WelcomeActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:name=".SignupActivity"
+            android:exported="false" />
+        <activity
+            android:name=".LoginActivity"
+            android:exported="false" />
+        <activity
+            android:name=".MainActivity"
+            android:exported="false"
+            android:configChanges="orientation|screenSize"/>
+    </application>
+
+</manifest>

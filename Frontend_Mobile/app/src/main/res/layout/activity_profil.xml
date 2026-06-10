@@ -1,0 +1,362 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#f5f5f5"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+
+    <ScrollView
+        android:id="@+id/scrollView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent">
+
+                <View
+                    android:id="@+id/view"
+                    android:layout_width="wrap_content"
+                    android:layout_height="360dp"
+                    android:background="@drawable/top_background33"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent"/>
+
+                <ImageView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:id="@+id/imagg"
+                    android:scaleType="centerCrop"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent"
+                    android:src="@drawable/circles"/>
+
+                <ImageView
+                    android:layout_width="120dp"
+                    android:layout_height="120dp"
+                    android:id="@+id/imagg2"
+                    android:layout_marginTop="-20dp"
+                    app:layout_constraintBottom_toBottomOf="@+id/view"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="@+id/imagg"
+                    app:layout_constraintTop_toTopOf="@+id/view"
+                    app:layout_constraintVertical_bias="0.25"
+                    android:src="@drawable/per"/>
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:id="@+id/ttv"
+                    android:layout_marginTop="16dp"
+                    android:text="@string/login_name2_hint"
+                    android:textColor="@color/white"
+                    android:textSize="20sp"
+                    android:textStyle="bold|italic"
+                    app:layout_constraintEnd_toEndOf="@+id/imagg2"
+                    app:layout_constraintStart_toStartOf="@+id/imagg2"
+                    app:layout_constraintTop_toBottomOf="@+id/imagg2"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:id="@+id/ttv2"
+                    android:layout_marginTop="18sp"
+                    android:text="name@gmail.com"
+                    android:textColor="@color/white"
+                    android:textSize="20sp"
+                    android:textStyle="bold|italic"
+                    app:layout_constraintEnd_toEndOf="@+id/ttv"
+                    app:layout_constraintStart_toStartOf="@+id/ttv"
+                    app:layout_constraintTop_toBottomOf="@+id/ttv"/>
+
+                <LinearLayout
+                    android:id="@+id/txtx2"
+                    android:layout_width="match_parent"
+                    android:layout_height="420dp"
+                    android:layout_marginStart="24dp"
+                    android:layout_marginEnd="24dp"
+                    android:layout_marginTop="30dp"
+                    android:layout_marginBottom="24dp"
+                    android:background="@drawable/white_background"
+                    android:elevation="3dp"
+                    android:orientation="vertical"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toBottomOf="@+id/ttv2"
+                    >
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:layout_marginTop="24dp"
+                        android:layout_marginStart="10dp"
+                        android:layout_marginEnd="10dp">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:id="@+id/ttv4"
+                            android:text="@string/login_name_hint"
+                            android:textStyle="bold|italic"
+                            android:layout_weight="1"
+                            android:layout_marginBottom="8dp"
+                            android:textSize="18sp"
+                            android:textColor="#0F7015"/>
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:id="@+id/ttvc1"
+                            android:text="change"
+                            android:textStyle="bold|italic"
+                            android:layout_weight="1"
+                            android:layout_marginBottom="8dp"
+                            android:textSize="16sp"
+                            android:textColor="#5b5b5b"
+                            android:textAlignment="textEnd"/>
+                    </LinearLayout>
+                    <View
+                        android:layout_width="match_parent"
+                        android:layout_height="1dp"
+                        android:id="@+id/view3"
+                        android:background="#d9d9d9"
+                        android:layout_marginStart="10dp"
+                        android:layout_marginEnd="10dp"
+                        android:layout_marginTop="6dp"
+                        android:layout_marginBottom="6dp"/>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:layout_marginTop="24dp"
+                        android:layout_marginStart="10dp"
+                        android:layout_marginEnd="10dp">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:id="@+id/ttv9"
+                            android:text="@string/login_prenom_hint"
+                            android:textStyle="bold|italic"
+                            android:layout_weight="1"
+                            android:layout_marginBottom="8dp"
+                            android:textSize="18sp"
+                            android:textColor="#0F7015"/>
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:id="@+id/ttv1"
+                            android:text="change"
+                            android:textStyle="bold|italic"
+                            android:layout_weight="1"
+                            android:layout_marginBottom="8dp"
+                            android:textSize="16sp"
+                            android:textColor="#5b5b5b"
+                            android:textAlignment="textEnd"/>
+                    </LinearLayout>
+
+                    <View
+                        android:layout_width="match_parent"
+                        android:layout_height="1dp"
+                        android:id="@+id/view8"
+                        android:background="#d9d9d9"
+                        android:layout_marginStart="10dp"
+                        android:layout_marginEnd="10dp"
+                        android:layout_marginTop="6dp"
+                        android:layout_marginBottom="6dp"/>
+                    <LinearLayout
+                        android:id="@+id/txtx"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:layout_marginTop="24dp"
+                        android:layout_marginStart="10dp"
+                        android:layout_marginEnd="10dp">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:id="@+id/ttvxe"
+                            android:text="@string/login_contc_hint"
+                            android:layout_weight="1"
+                            android:textStyle="bold|italic"
+                            android:layout_marginBottom="8dp"
+                            android:textSize="18sp"
+                            android:textColor="#0F7015"/>
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:id="@+id/ttvx"
+                            android:text="change"
+                            android:textStyle="bold|italic"
+                            android:layout_weight="1"
+                            android:layout_marginBottom="8dp"
+                            android:textSize="16sp"
+                            android:textColor="#5b5b5b"
+                            android:textAlignment="textEnd"/>
+                    </LinearLayout>
+
+                    <View
+                        android:layout_width="match_parent"
+                        android:layout_height="1dp"
+                        android:id="@+id/view4"
+                        android:background="#d9d9d9"
+                        android:layout_marginStart="10dp"
+                        android:layout_marginEnd="10dp"
+                        android:layout_marginTop="6dp"
+                        android:layout_marginBottom="6dp"/>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:layout_marginTop="24dp"
+                        android:layout_marginStart="10dp"
+                        android:layout_marginEnd="10dp">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:id="@+id/ttv6"
+                            android:text="@string/login_numero_hint"
+                            android:layout_weight="1"
+                            android:textStyle="bold|italic"
+                            android:layout_marginBottom="8dp"
+                            android:textSize="18sp"
+                            android:textColor="#0F7015"/>
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:id="@+id/ttvc2"
+                            android:text="change"
+                            android:textStyle="bold|italic"
+                            android:layout_weight="1"
+                            android:layout_marginBottom="8dp"
+                            android:textSize="16sp"
+                            android:textColor="#5b5b5b"
+                            android:textAlignment="textEnd"/>
+                    </LinearLayout>
+
+                    <View
+                        android:layout_width="match_parent"
+                        android:layout_height="1dp"
+                        android:id="@+id/view11"
+                        android:background="#d9d9d9"
+                        android:layout_marginStart="10dp"
+                        android:layout_marginEnd="10dp"
+                        android:layout_marginTop="6dp"
+                        android:layout_marginBottom="6dp"/>
+
+
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:layout_marginTop="24dp"
+                        android:layout_marginStart="10dp"
+                        android:layout_marginEnd="10dp">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:id="@+id/ttv8"
+                            android:text="@string/email"
+                            android:textStyle="bold|italic"
+                            android:layout_weight="1"
+                            android:layout_marginBottom="8dp"
+                            android:textSize="18sp"
+                            android:textColor="#0F7015"/>
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:id="@+id/ttvc3"
+                            android:text="change"
+                            android:textStyle="bold|italic"
+                            android:layout_weight="1"
+                            android:layout_marginBottom="8dp"
+                            android:textSize="16sp"
+                            android:textColor="#5b5b5b"
+                            android:textAlignment="textEnd"/>
+                    </LinearLayout>
+                    <View
+                        android:layout_width="match_parent"
+                        android:layout_height="1dp"
+                        android:id="@+id/view5"
+                        android:background="#d9d9d9"
+                        android:layout_marginStart="10dp"
+                        android:layout_marginEnd="10dp"
+                        android:layout_marginTop="6dp"
+                        android:layout_marginBottom="6dp"/>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:layout_marginTop="24dp"
+                        android:layout_marginStart="10dp"
+                        android:layout_marginEnd="10dp">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:id="@+id/ttv10"
+                            android:text="@string/login_password_hint"
+                            android:textStyle="bold|italic"
+                            android:layout_weight="1"
+                            android:layout_marginBottom="8dp"
+                            android:textSize="18sp"
+                            android:textColor="#0F7015"/>
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:id="@+id/ttvc4"
+                            android:text="change"
+                            android:textStyle="bold|italic"
+                            android:layout_weight="1"
+                            android:layout_marginBottom="8dp"
+                            android:textSize="16sp"
+                            android:textColor="#5b5b5b"
+                            android:textAlignment="textEnd"/>
+                    </LinearLayout>
+                    <View
+                        android:layout_width="match_parent"
+                        android:layout_height="1dp"
+                        android:id="@+id/view2"
+                        android:background="#d9d9d9"
+                        android:layout_marginStart="10dp"
+                        android:layout_marginEnd="10dp"
+                        android:layout_marginTop="6dp"
+                        android:layout_marginBottom="6dp"/>
+                </LinearLayout>
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:id="@+id/btnt"
+                android:text="@string/EditProfile"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:background="@drawable/background_btn"
+                style="@android:style/Widget.Button"
+                android:layout_margin="24dp"/>
+        </LinearLayout>
+
+    </ScrollView>
+</androidx.constraintlayout.widget.ConstraintLayout>

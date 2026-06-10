@@ -1,0 +1,9 @@
+<resources>
+    <string-array name="typeOptions">
+        <item>Céréales</item>
+        <item>Élevage</item>
+        <item>Arboriculture</item>
+        <item>Cultures Biologiques</item>
+        <item>Cultures Mixtes</item>
+    </string-array>
+</resources>
